@@ -16,6 +16,12 @@ Paste this example and click **Format**. Check the last digit of the ID and coun
 
 A typical JavaScript parse-and-stringify round trip rounds the ID and drops the first tag. My formatter preserves both keys and every digit. The data stays in your browser.
 
+### Minecraft Shorts for Codex
+
+[**Explore the skill and three video samples ↗**](https://github.com/JavierAbelDev/minecraft-shorts-codex) · [YouTube](https://www.youtube.com/@Nexus_play77-r4q)
+
+I use Blender and Three.js to animate vertical shorts. The skill includes my seven-step scene review and a Python tool that checks shot timing.
+
 ### Python tools
 
 | Project | What it does | Tests |

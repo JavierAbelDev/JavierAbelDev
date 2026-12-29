@@ -1,22 +1,35 @@
 <img src="./banner.png" width="100%" alt="Javier Abel • Tools and automation">
 
-I’m Javier, based in Mexico. I build small tools in Python and JavaScript. I’m interested in software security and in the details that make everyday tools reliable, like preserving a large ID or undoing a file move.
+I’m Javier, a developer based in Mexico. I build Python tools for repetitive tasks and JavaScript apps that run in the browser. I’m available for **bug fixes, automation scripts, and regression tests**.
 
 <img src="./python.png" height="26" alt="Python"> <img src="./js.png" height="26" alt="JavaScript"> <img src="./test.png" height="26" alt="Testing">
 
-### Selected projects
+### Try my JSON formatter
 
-**[JSON Validator](https://github.com/JavierAbelDev/json-validator)**  
-Check and format JSON locally in the browser. The formatter preserves large integers, duplicate keys and the spaces inside strings.
+[**Open the live demo ↗**](https://javierabeldev.github.io/json-validator/) · [Source code](https://github.com/JavierAbelDev/json-validator) · [Tests](https://github.com/JavierAbelDev/json-validator/blob/main/core.test.js)
 
-**[File Organizer](https://github.com/JavierAbelDev/file-organizer)**  
-Preview a folder cleanup and reverse it from a journal. A content check protects files edited after a move.
+Paste this example and click **Format**. Check the last digit of the ID and count the `tag` keys.
 
-**[Dependency Checker](https://github.com/JavierAbelDev/dependency-checker)**  
-Compare Python requirements with PyPI releases and export the results as JSON. See which pins exclude a newer version.
+```json
+{"id":9007199254740993,"tag":"first","tag":"second"}
+```
 
-### Learning and collaboration
+A typical JavaScript parse-and-stringify round trip rounds the ID and drops the first tag. My formatter preserves both keys and every digit. The data stays in your browser.
 
-I’m learning how to turn a bug report into a small, reproducible test and run it with GitHub Actions. I’m open to bug fixes, test coverage and automation work in open source.
+### Python tools
 
-Found an edge case? Open an issue in the relevant project with a small example and the result you expected.
+| Project | What it does | Tests |
+| --- | --- | --- |
+| [File Organizer](https://github.com/JavierAbelDev/file-organizer) | Preview a folder cleanup, then undo it from a journal. A checksum protects files edited after the move. | [File operations](https://github.com/JavierAbelDev/file-organizer/blob/main/test_organize.py) |
+| [Dependency Checker](https://github.com/JavierAbelDev/dependency-checker) | Find version pins that block newer PyPI releases and export a JSON report. | [Version checks](https://github.com/JavierAbelDev/dependency-checker/blob/main/test_check_deps.py) |
+
+### Open-source work
+
+- [Signpost · PR #140](https://github.com/Signpost-Labs/signpost-app/pull/140/files) — Added checks for broken relative links in project documentation.
+- [Diaspora · PR #510](https://github.com/angeloasante/Diaspora_AI_Visa_data/pull/510/files) — Documented two Danish airport transit exemptions and added a regression test.
+
+### Work with me
+
+[Start a conversation on GitHub](https://github.com/JavierAbelDev/JavierAbelDev/issues/new) with a short description of the task and the result you need. Issues are public, so please leave out private data.
+
+**También puedes escribirme en español.**
